@@ -1,4 +1,4 @@
-# GET `/:userid/feeds/list`
+# GET `/:userid/subscriptions`
 ## 概要
 RSSフィードのリストを受け取る．
 
