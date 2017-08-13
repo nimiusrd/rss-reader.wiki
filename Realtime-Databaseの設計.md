@@ -127,7 +127,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
   }
 }
 ```
-
+インデントレベル:6になった．
 
 ## `/feeds/fuga/items/piyo/preference`の分離
 
@@ -187,4 +187,4 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
   }
 }
 ```
-
+インデントレベル:5になった．
