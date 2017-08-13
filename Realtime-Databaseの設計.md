@@ -82,6 +82,41 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
 ```
 インデントレベル:5になった．
 
+# より良い構造にする
+`/feeds/fuga/items/piyo/preference`を分離するとよさそう．
 
-
+```json
+{
+  "users": {
+    "hoge": {
+      "feeds": {
+        "fuga": true
+      }
+    }
+  },
+  "feeds": {
+    "fuga": {
+      "title": "string",
+      "url": "string",
+      "items": {
+        "piyo": {
+          "title": "string",
+          "url": "string",
+          "description": "string"
+        }
+      },
+      "users": {
+        "hoge": true
+      }
+    }
+  },
+  "preferences": {
+    "hoge": {
+      "fuga": {
+        "piyo": "number"
+      }
+    }
+  }
+}
+```
 
