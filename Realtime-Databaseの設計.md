@@ -131,7 +131,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
 
 ## `/items/:userid/:feedid/:itemid/preference`の分離
 `/items/:userid/:feedid/:itemid/preference`はユーザーに依存するが，その他の部分はしていないので分離するとネストが一つ減る．
-すなわち，`/items/:userid/:feedid/:itemid/`から``/items/:feedid/:itemid/`にできる．
+すなわち，`/items/:userid/:feedid/:itemid/`から`/items/:feedid/:itemid/`にできる．
 
 ```json
 {
