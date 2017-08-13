@@ -84,7 +84,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
 
 # より良い構造にする
 
-## `/feeds/fuga/items`の分離
+## `/feeds/:feedid/items`の分離
 
 ```json
 {
@@ -129,7 +129,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
 ```
 インデントレベル:6になった．
 
-## `/feeds/fuga/items/piyo/preference`の分離
+## `/feeds/:feedid/items/:itemid/preference`の分離
 `preference`はユーザーに依存するが，その他の部分はしていないので分離するとネストが一つ減る．
 
 ```json
