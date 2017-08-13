@@ -25,4 +25,13 @@ RSSフィードのリストを受け取る．
 
 ## 出力
 
+# POST `/:userid/:feedid/:itemid/preference`
+
+## 概要
+アイテムの評価を保存する．
+
+## 入力
+
+## 出力
+
 
