@@ -51,7 +51,7 @@
 
 
 # フラットにする
-
+https://firebase.google.com/docs/database/web/structure-data にしたがって機械的にフラットする．
 ```json
 {
   "users": {
@@ -67,9 +67,19 @@
       "url": "string",
       "users": {
         "hoge": true
+      },
+      "items": {
+        "piyo": {
+          "title": "string",
+          "url": "string",
+          "description": "string"
+          "preference": "number"
+        }
       }
     }
   }
 }
 ```
-インデントレベル:4になった
+インデントレベル:5になった．
+
+
