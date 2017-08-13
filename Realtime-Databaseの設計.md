@@ -130,6 +130,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
 インデントレベル:6になった．
 
 ## `/feeds/fuga/items/piyo/preference`の分離
+`preference`はユーザーに依存するが，その他の部分はしていないので分離するとネストが一つ減る．
 
 ```json
 {
