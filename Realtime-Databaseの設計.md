@@ -72,7 +72,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
         "piyo": {
           "title": "string",
           "url": "string",
-          "description": "string"
+          "description": "string",
           "preference": "number"
         }
       }
@@ -81,5 +81,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
 }
 ```
 インデントレベル:5になった．
+
+
 
 
