@@ -144,27 +144,46 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
     "fuga": {
       "title": "string",
       "url": "string",
+      "users": {
+        "hoge": true
+      },
       "items": {
+        "piyo": true
+      }
+    }
+  },
+  "items": {
+    "hoge": {
+      "fuga": {
         "piyo": {
           "title": "string",
           "url": "string",
-          "description": "string"
+          "description": "string",
+          "preference": "number",
+          "users": {
+            "hoge": true
+          },
+          "feeds": {
+            "fuga": true
+          }
         }
-      },
-      "users": {
-        "hoge": true
       }
     }
   },
   "preferences": {
     "hoge": {
       "fuga": {
-        "piyo": "number"
-        "users": {
-          "hoge": true
-        },
-        "feeds": {
-          "fuga": true
+        "piyo": {
+          "value": "number",
+          "users": {
+            "hoge": true
+          },
+          "feeds": {
+            "fuga": true
+          },
+          "items": {
+            "piyo": true
+          }
         }
       }
     }
