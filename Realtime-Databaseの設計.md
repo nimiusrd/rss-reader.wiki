@@ -114,7 +114,7 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
           "title": "string",
           "url": "string",
           "description": "string",
-          "preference": "number"
+          "preference": "number",
           "users": {
             "hoge": true
           },
