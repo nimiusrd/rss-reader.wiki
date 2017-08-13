@@ -83,7 +83,53 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
 インデントレベル:5になった．
 
 # より良い構造にする
-`/feeds/fuga/items/piyo/preference`を分離するとよさそう．
+
+## `/feeds/fuga/items`の分離
+
+```json
+{
+  "users": {
+    "hoge": {
+      "feeds": {
+        "fuga": true
+      }
+    }
+  },
+  "feeds": {
+    "fuga": {
+      "title": "string",
+      "url": "string",
+      "users": {
+        "hoge": true
+      },
+      "items": {
+        "piyo": true
+      }
+    }
+  },
+  "items": {
+    "hoge": {
+      "fuga": {
+        "piyo": {
+          "title": "string",
+          "url": "string",
+          "description": "string",
+          "preference": "number"
+          "users": {
+            "hoge": true
+          },
+          "feeds": {
+            "fuga": true
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+
+## `/feeds/fuga/items/piyo/preference`の分離
 
 ```json
 {
@@ -114,6 +160,12 @@ https://firebase.google.com/docs/database/web/structure-data にしたがって�
     "hoge": {
       "fuga": {
         "piyo": "number"
+        "users": {
+          "hoge": true
+        },
+        "feeds": {
+          "fuga": true
+        }
       }
     }
   }
